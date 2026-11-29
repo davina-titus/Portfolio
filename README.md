@@ -4,20 +4,6 @@ Personal portfolio of **Davina Titus**  Computer Science (Software Engineering) 
 
 🔗 **Live site:** [davinatitus.com](https://davinatitus.com)
 
----
-
-## About
-
-This site is where I showcase my projects, research, and experience. 
-
-## Tech Stack
-
-<!-- Update to match your actual stack -->
-- **Frontend:** HTML, CSS, JavaScript
-- **Styling:** Custom CSS (dark theme, gold accent palette)
-- **Fonts:** Cormorant Garamond (Google Fonts)
-- **Hosting:** _e.g. Vercel / Netlify / GitHub Pages_
-
 ## Running Locally
 
 ```bash
@@ -53,6 +39,3 @@ If the site is plain static HTML, you can instead just open `index.html` in a br
 - Portfolio: [davinatitus.com](https://davinatitus.com)
 - GitHub: [@davina-titus](https://github.com/davina-titus)
 
----
-
-© 2026 Davina Titus. All rights reserved.
